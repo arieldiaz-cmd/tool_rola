@@ -1,4 +1,4 @@
-# TOOL_ROLA — Supply Chain Routing Optimizer
+﻿# TOOL_ROLA â€” Supply Chain Routing Optimizer
 
 Claude Code skill for MercadoLibre's supply chain routing optimization across 3 countries.
 
@@ -7,11 +7,11 @@ Claude Code skill for MercadoLibre's supply chain routing optimization across 3 
 TOOL_ROLA calculates optimal routing fractions between fulfillment zones based on:
 - **IBP** (Integrated Business Planning): planned warehouse volumes by month
 - **Share Destino**: geographic demand distribution by zone
-- **Penetración**: local delivery target range per zone
+- **PenetraciÃ³n**: local delivery target range per zone
 
 The core formula:
 ```
-X_LOCAL = LEAST(90%, P_TARGET × S_zone / V_zone)
+X_LOCAL = LEAST(90%, P_TARGET Ã— S_zone / V_zone)
 ```
 Residual demand is distributed proportionally across all destination zones.
 
@@ -72,8 +72,8 @@ scripts/tool_rola_dashboard.ps1  # HTML dashboard generator (PowerShell)
 **BigQuery**: `meli-bi-data.SBOX_SHIPPINGSOP.TOOL_ROLA_OUTPUT`  
 **Dashboard**: `$TEMP/tool_rola_dashboard.html` (interactive HTML, 3 tabs)
 
-Dashboard KPIs per zone × month:
+Dashboard KPIs per zone Ã— month:
 - Share Origen (% volume leaving from zone)
 - Share Destino (% volume arriving to zone)
-- Penetración (% local demand served locally)
+- PenetraciÃ³n (% local demand served locally)
 - NOT OK (% volume routed outside home zone)
